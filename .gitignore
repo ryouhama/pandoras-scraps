@@ -1,0 +1,5 @@
+# Claude Code — ローカル個人設定（コミットしない）
+.claude/settings.local.json
+
+# OS
+.DS_Store
